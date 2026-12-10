@@ -17,6 +17,8 @@
 
 Full-stack Security Operations Center dashboard aggregating security alerts from SIEM/Splunk and OCI infrastructure metrics into a unified Grafana visualization platform. One pane of glass across cloud posture, compliance, and active alerts.
 
+> **Status:** portfolio prototype. I built it to learn the stack; it has not been deployed or used in production, so no performance numbers are claimed.
+
 ## What It Does
 
 - Aggregates alerts from multiple sources — SIEM, OCI, internal systems
